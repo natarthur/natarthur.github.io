@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.kaladanjhsb.school",
+    "sha256_cert_fingerprints": ["96:DE:93:59:6A:54:41:BC:2D:D4:C6:41:81:24:1A:7C:C2:4F:2A:39:33:6F:93:1D:59:61:5C:C9:53:F4:84:96"]
+  }
+}]
